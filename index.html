@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>School Management — Digi-123</title>
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1>School Management</h1>
+      <nav>
+        <a href="#home">Home</a>
+        <a href="#features">Features</a>
+        <a href="#demo">Demo</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="home" class="hero">
+      <h2>Manage students, staff, schedules, and reports — simply.</h2>
+      <p>This is a simple static demo website for a School Management system. Use it as a starting point for a full web app.</p>
+      <a class="btn" href="#demo">Try the demo</a>
+    </section>
+
+    <section id="features">
+      <h3>Core features</h3>
+      <ul>
+        <li>Student registration & profiles</li>
+        <li>Attendance tracking</li>
+        <li>Grades & reporting</li>
+        <li>Timetable & scheduling</li>
+        <li>Staff and parent portals</li>
+      </ul>
+    </section>
+
+    <section id="demo">
+      <h3>Interactive demo</h3>
+      <p>Below are some basic client-side mockups for key flows.</p>
+
+      <div class="card">
+        <h4>Register student</h4>
+        <form id="register-form">
+          <label>Name <input name="name" required></label>
+          <label>Class <input name="class"></label>
+          <button type="submit">Register</button>
+        </form>
+        <div id="register-result" class="result"></div>
+      </div>
+
+      <div class="card">
+        <h4>Record attendance</h4>
+        <button id="mark-attendance">Mark today's attendance (mock)</button>
+        <div id="attendance-result" class="result"></div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h3>Contact</h3>
+      <p>Repository: <a href="https://github.com/HJBKUG/Digi-123">HJBKUG/Digi-123</a></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">© 2026 School Management Demo</div>
+  </footer>
+
+  <script src="/js/script.js"></script>
+</body>
+</html>
